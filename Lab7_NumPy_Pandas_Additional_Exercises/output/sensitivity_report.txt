@@ -1,0 +1,49 @@
+STATISTICAL ROBUSTNESS AND SENSITIVITY ANALYSIS
+=======================================================
+
+Student: Camarce
+Student ID: TUPM-26-1902
+Random Seed: 261902
+Bootstrap Repetitions: 220
+
+SELECTED FEATURES
+------------------------------
+Feature_381
+Feature_422
+Feature_319
+Feature_580
+Feature_294
+
+LARGEST CHANGE IN MEAN DIFFERENCE
+------------------------------
+Feature: Feature_294
+Absolute Change: 2.525935
+
+FEATURES WITH CHANGED DIFFERENCE SIGN
+------------------------------
+None
+
+FEATURES WITH CHANGED RANKING
+------------------------------
+None
+
+REPRODUCIBILITY
+------------------------------
+Verified: True
+
+INTERPRETATION
+------------------------------
+The available-case and median-imputed strategies were
+compared using their Fail-minus-Pass mean differences.
+The bootstrap confidence intervals describe the
+variation in the estimated differences across repeated
+stratified resamples.
+
+A changed difference sign indicates that the direction
+of the group difference depends on the preparation
+strategy. A changed ranking indicates that the relative
+ordering of features also depends on that strategy.
+
+A confidence interval containing zero means that zero
+is within the estimated 95% percentile interval.
+This should be considered when interpreting the results.
